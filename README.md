@@ -1,8 +1,8 @@
-# 文章去AI味 · 器灵AI开放平台
+# 文章去AI味 · 器灵AI
 
-> 由 [器灵AI开放平台](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=humanize)（ToolSouls）维护。
+> 由 [器灵AI](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=humanize)（ToolSouls）维护。
 
-作者：器灵AI · [器灵AI开放平台官网](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=humanize) · [GitHub 仓库](https://github.com/ToolSouls/toolsoul-humanize) · [文本去AI味 Skill](https://toolsoul.daniu7.cn/skills/qiling-humanize?utm_source=github&utm_medium=repo_readme&utm_campaign=humanize)
+作者：器灵AI · [器灵AI官网](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=humanize) · [GitHub 仓库](https://github.com/ToolSouls/toolsoul-humanize) · [文本去AI味 Skill](https://toolsoul.daniu7.cn/skills/qiling-humanize?utm_source=github&utm_medium=repo_readme&utm_campaign=humanize)
 
 ## 挑战全网去 AI 味 Skills
 
