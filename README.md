@@ -1,8 +1,8 @@
 # 文章去AI味 · 器灵AI
 
-> 由 [器灵AI](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=humanize)（ToolSouls）维护。
+> 由 [器灵AI](https://daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=humanize)（ToolSouls）维护。
 
-作者：器灵AI · [器灵AI官网](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=humanize) · [GitHub 仓库](https://github.com/ToolSouls/toolsoul-humanize) · [文本去AI味 Skill](https://toolsoul.daniu7.cn/skills/qiling-humanize?utm_source=github&utm_medium=repo_readme&utm_campaign=humanize)
+作者：器灵AI · [器灵AI官网](https://daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=humanize) · [GitHub 仓库](https://github.com/ToolSouls/toolsoul-humanize) · [文本去AI味 Skill](https://daniu7.cn/skills/qiling-humanize?utm_source=github&utm_medium=repo_readme&utm_campaign=humanize)
 
 ## 挑战全网去 AI 味 Skills
 
@@ -47,7 +47,7 @@
 
 新用户可获得平台发放的免费改文次数，目前赠送 5 次，具体以平台实际权益为准。免费权益可直接用于 API 调用；用完后按平台实际价格计费。
 
-改文通过器灵服务处理，正文会发送到 `https://toolsoul.daniu7.cn`。超出单次 2000 字符上限的文章会分段处理，调用次数在提交前展示。
+改文通过器灵服务处理，正文会发送到 `https://daniu7.cn`。超出单次 2000 字符上限的文章会分段处理，调用次数在提交前展示。
 
 ## 安装与首次接入
 
@@ -77,7 +77,7 @@ python3 scripts/humanize.py authorize
 
 ### 手动配置（备用）
 
-登录[器灵 API Key 页面](https://toolsoul.daniu7.cn/account/api-keys)，查看已有默认 Key；在自己的本地交互终端、技能目录下执行：
+登录[器灵 API Key 页面](https://daniu7.cn/account/api-keys)，查看已有默认 Key；在自己的本地交互终端、技能目录下执行：
 
 ```sh
 python3 scripts/humanize.py configure
@@ -108,9 +108,9 @@ python3 scripts/humanize.py rewrite --input article.md --output article.humanize
 
 `rewrite` 保存任务 ID，查询原任务并交付保留换行的服务成稿；实际扣费和余额来自接口响应。任务状态文件默认是 `article.humanized.md.qiling-state.json`，按私有文件保存且不会进入 Git。旧版本已提交任务仍按原分段恢复，避免重复计费。
 
-中断后重新执行同一条 `rewrite` 命令即可继续。若提交结果尚未明确，先在[用量页](https://toolsoul.daniu7.cn/account/api-usage)核对，按脚本提示关联原任务；确认没有创建任务后才重新提交。完整恢复说明见 [SKILL.md](SKILL.md)。
+中断后重新执行同一条 `rewrite` 命令即可继续。若提交结果尚未明确，先在[用量页](https://daniu7.cn/account/api-usage)核对，按脚本提示关联原任务；确认没有创建任务后才重新提交。完整恢复说明见 [SKILL.md](SKILL.md)。
 
-[开放接口文档](https://toolsoul.daniu7.cn/account/api-docs?endpoint=remove_ai) · [本技能使用的接口说明](references/api.md)
+[开放接口文档](https://daniu7.cn/account/api-docs?endpoint=remove_ai) · [本技能使用的接口说明](references/api.md)
 
 ## 本地验证
 
