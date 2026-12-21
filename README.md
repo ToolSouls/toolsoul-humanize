@@ -1,29 +1,28 @@
-# 文章去AI味 · 器灵AI
+# 文本去AI味｜中文去AI味 Skill 与文本去AI率 API
 
-> 由 [器灵AI](https://daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=humanize)（ToolSouls）维护。
+> 器灵AI官方开源项目，面向需要**文本去AI味**、**中文去AI味**、**公众号文章去AI味**和降低 AI 痕迹的创作者、编辑团队与开发者。
+>
+> 提供 Agent Skill 与开放 API 两种方式：Skill 适合在 Codex、Claude Code 等客户端中逐篇处理，API 适合接入软件、网站或自动化内容流程。
 
-作者：器灵AI · [器灵AI官网](https://daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=humanize) · [GitHub 仓库](https://github.com/ToolSouls/toolsoul-humanize) · [文本去AI味 Skill](https://daniu7.cn/skills/qiling-humanize?utm_source=github&utm_medium=repo_readme&utm_campaign=humanize)
+由 [器灵AI](https://daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=humanize)（ToolSouls）维护。
 
-## 挑战全网去 AI 味 Skills
+作者：器灵AI · [器灵AI官网](https://daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=humanize) · [GitHub 仓库](https://github.com/ToolSouls/toolsoul-humanize) · [文本去AI味 Skill](https://daniu7.cn/skills/qiling-humanize?utm_source=github&utm_medium=repo_readme&utm_campaign=humanize) · [文本去AI率 API](https://daniu7.cn/apis?api=remove_ai&utm_source=github&utm_medium=repo_readme&utm_campaign=humanize)
 
-一年研究，百万次改文积累。器灵邀请所有去 AI 味 Skills，用腾讯朱雀检测结果正面交锋。
+## 文本去AI味实测数据
 
-同一篇原文，同一个检测平台。改完直接测，原文、改文、检测截图全部摆上桌。
+文本去AI味不是简单替换几个词，而是调整句式、节奏和衔接方式，让中文文章读起来更自然，同时尽量保留事实、数字、专业术语、段落和换行。
 
-欢迎带上你认为最强的 Skill。谁的效果更强，让结果说话。
+下面记录同一篇原文在改写前后的检测结果。原文、改文、检测截图全部公开，方便自行复测。
 
-**新用户可免费试用。拿你自己的文章来，亲自验。**
-
-## 腾讯朱雀实测
-
-以下是器灵提供的完整原文、接口改文与检测截图。指标按朱雀显示的三个类别分别记录。
+以下为已记录的检测案例，指标按页面显示的三个类别分别记录。
 
 | 案例 | AI 特征（改前 → 改后） | 疑似 AI（改前 → 改后） | 人工特征（改前 → 改后） |
 |---|---:|---:|---:|
 | [重新认识阅读](examples/reading/before.md) | 65.17% → **0%** | 34.83% → 0% | 0% → **100%** |
 | [青少年媒介素养](examples/media-literacy/before.md) | 49.02% → **0%** | 50.98% → 20.98% | 0% → **79.02%** |
+| [轻断食文章改写（截图为用户提供）](examples/fasting/README.md) | 100% → **0%** | 0% → 0% | 0% → **100%** |
 
-两篇改文的检测结论均为 **“人工创作特征显著”**。
+三组案例的改后结果均显示人工创作特征提升。
 
 ### 重新认识阅读
 
@@ -41,7 +40,52 @@
 |---|---|
 | ![媒介素养原文的朱雀检测结果](examples/media-literacy/before.png) | ![媒介素养改文的朱雀检测结果](examples/media-literacy/after.png) |
 
-截图显示的朱雀模型更新时间为 2026-07-21。[打开腾讯朱雀自行复测](https://matrix.tencent.com/ai-detect/ai_gen)。
+前两组截图显示的朱雀模型更新时间为 2026-07-21。[打开腾讯朱雀自行复测](https://matrix.tencent.com/ai-detect/ai_gen)。
+
+### 轻断食文章改写
+
+[查看案例说明](examples/fasting/README.md)
+
+| 改前 | 改后 |
+|---|---|
+| ![轻断食文章改前：AI 特征 100%](examples/fasting/before.png) | ![轻断食文章改后：人工创作特征显著](examples/fasting/after.png) |
+
+该组截图由用户提供，未包含模型更新时间和检测日期，因此仅记录截图可见结果：
+
+- 改前：未发现明显的人工创作特征，AI 特征 100%、疑似 AI 0%、人工特征 0%。
+- 改后：人工创作特征显著，AI 特征 0%、疑似 AI 0%、人工特征 100%。
+
+检测页面同时提示：**本结果仅为辅助判断，不应作为任何审核或处罚的决定性依据。** 这里的 100% 只对应截图中的单次输入和检测结果，不代表所有文章都能达到相同结果。
+
+## 文本去AI味适合哪些场景
+
+- 公众号文章去AI味：保留观点、案例和段落结构，减少模板化表达。
+- 中文文章去AI味：处理博客、专栏、产品说明、营销文案和长文初稿。
+- AI 写作润色：降低重复句式、空泛排比、翻译腔和生硬的过渡语。
+- 内容团队审稿：在发布前统一表达质量，并保留事实、数字和专业术语。
+- 开发者批量处理：通过文本去AI率 API 接入自有软件、网站或内容系统。
+
+## 文本去AI味常见问题
+
+### 文本去AI味是什么意思？
+
+文本去AI味是减少文章中的模板化句式、机械衔接和明显模型表达习惯，让内容更接近自然中文写作。它不是“AI 降重”，也不等于虚构经历或绕过平台审核。
+
+### 公众号文章可以文本去AI味吗？
+
+可以。处理公众号文章时，应重点检查标题、开头、案例、数据和结尾是否符合账号定位。改写完成后仍需人工核对事实与引用，并遵守微信公众平台规则。
+
+### 文本去AI味 Skill 和文本去AI率 API 怎么选？
+
+Skill 适合在 Codex、Claude Code 等支持 AgentSkills 的客户端中逐篇处理；API 适合软件、网站、批量任务和自动化工作流。两者都使用器灵改文服务。
+
+### 文本去AI味能保证通过所有检测平台吗？
+
+不能保证。不同平台的模型和判定标准不同，同一篇文章在不同时间的结果也可能变化。仓库中的截图只记录对应样本的实际结果，不能替代对当前文章的复测。
+
+### 长文超过单次上限怎么办？
+
+超过单次字符上限的文章会自动分段处理，并在提交前展示预计调用次数。各分段按原文顺序合并，尽量保留段落和真实换行。
 
 ## 新用户免费体验
 
